@@ -29,7 +29,7 @@ Sin instalar nada · Sin dar tu contraseña · 100% en tu navegador
 2. Abrí la consola del navegador:
    - **Windows / Linux:** `F12` o `Ctrl + Shift + J`
    - **Mac:** `⌘ + ⌥ + J` (Chrome) · `⌘ + ⌥ + I` (Firefox)
-3. Copiá **todo** el contenido de [`instaclean.js`](./instaclean.js) (botón *Copy raw file* en GitHub) o usá la [página del proyecto](https://TU-USUARIO.github.io/instaclean/) con el botón **Copiar código**.
+3. Copiá **todo** el contenido de [`instaclean.js`](./instaclean.js) (botón *Copy raw file* en GitHub) o usá la [página del proyecto](https://github.com/Mr-Saitam/instaclean) con el botón **Copiar código**.
 4. Pegalo en la consola y apretá **Enter**.
 5. Tocá **Escanear mi cuenta**, elegí las cuentas y confirmá.
 
